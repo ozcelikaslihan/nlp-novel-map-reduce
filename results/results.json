@@ -1,0 +1,1310 @@
+{
+  "runs": {
+    "main": {
+      "words": 977,
+      "rouge": {
+        "rouge1": {
+          "p": 17.4,
+          "r": 39.35,
+          "f": 24.13
+        },
+        "rouge2": {
+          "p": 2.46,
+          "r": 5.57,
+          "f": 3.41
+        },
+        "rougeL": {
+          "p": 6.65,
+          "r": 15.05,
+          "f": 9.23
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 22.42,
+          "r": 50.69,
+          "f": 31.09
+        },
+        "rouge2": {
+          "p": 3.18,
+          "r": 7.19,
+          "f": 4.41
+        },
+        "rougeL": {
+          "p": 7.88,
+          "r": 17.82,
+          "f": 10.93
+        }
+      },
+      "facts": {
+        "beginning": 5,
+        "middle": 5,
+        "end": 3
+      },
+      "cut_off": false,
+      "llm_calls": 32,
+      "seconds": 1202.7,
+      "prompt_tokens": 102361,
+      "answer_tokens": 12959,
+      "chunks": 27,
+      "chunk_tokens": [
+        2838,
+        3861,
+        2986,
+        3912,
+        2534,
+        3860,
+        801,
+        3772,
+        3836,
+        3617,
+        3596,
+        2205,
+        3718,
+        3737,
+        3829,
+        3939,
+        3825,
+        1257,
+        3497,
+        3900,
+        3707,
+        3865,
+        3863,
+        3324,
+        3929,
+        3330,
+        382
+      ],
+      "map_output_tokens": 8806
+    },
+    "baseline_truncated": {
+      "words": 360,
+      "rouge": {
+        "rouge1": {
+          "p": 22.79,
+          "r": 18.52,
+          "f": 20.43
+        },
+        "rouge2": {
+          "p": 2.0,
+          "r": 1.62,
+          "f": 1.79
+        },
+        "rougeL": {
+          "p": 13.11,
+          "r": 10.65,
+          "f": 11.75
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 28.49,
+          "r": 23.15,
+          "f": 25.54
+        },
+        "rouge2": {
+          "p": 2.57,
+          "r": 2.09,
+          "f": 2.3
+        },
+        "rougeL": {
+          "p": 14.53,
+          "r": 11.81,
+          "f": 13.03
+        }
+      },
+      "facts": {
+        "beginning": 1,
+        "middle": 0,
+        "end": 0
+      },
+      "cut_off": false,
+      "llm_calls": 1,
+      "seconds": 71.2,
+      "prompt_tokens": 5663,
+      "answer_tokens": 804,
+      "seen_tokens": 5571
+    },
+    "tfidf_then_llm": {
+      "words": 374,
+      "rouge": {
+        "rouge1": {
+          "p": 27.6,
+          "r": 23.38,
+          "f": 25.31
+        },
+        "rouge2": {
+          "p": 4.66,
+          "r": 3.94,
+          "f": 4.27
+        },
+        "rougeL": {
+          "p": 12.57,
+          "r": 10.65,
+          "f": 11.53
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 33.06,
+          "r": 28.01,
+          "f": 30.33
+        },
+        "rouge2": {
+          "p": 4.66,
+          "r": 3.94,
+          "f": 4.27
+        },
+        "rougeL": {
+          "p": 13.93,
+          "r": 11.81,
+          "f": 12.78
+        }
+      },
+      "facts": {
+        "beginning": 0,
+        "middle": 1,
+        "end": 2
+      },
+      "cut_off": false,
+      "llm_calls": 1,
+      "seconds": 88.5,
+      "prompt_tokens": 5362,
+      "answer_tokens": 793,
+      "sentences": 156,
+      "of": 4302
+    },
+    "reduce_shuffled": {
+      "words": 918,
+      "rouge": {
+        "rouge1": {
+          "p": 17.54,
+          "r": 37.27,
+          "f": 23.85
+        },
+        "rouge2": {
+          "p": 2.4,
+          "r": 5.1,
+          "f": 3.26
+        },
+        "rougeL": {
+          "p": 6.64,
+          "r": 14.12,
+          "f": 9.04
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 23.09,
+          "r": 49.07,
+          "f": 31.41
+        },
+        "rouge2": {
+          "p": 2.73,
+          "r": 5.8,
+          "f": 3.71
+        },
+        "rougeL": {
+          "p": 8.06,
+          "r": 17.13,
+          "f": 10.96
+        }
+      },
+      "facts": {
+        "beginning": 4,
+        "middle": 3,
+        "end": 2
+      },
+      "cut_off": false,
+      "llm_calls": 5,
+      "seconds": 338.4,
+      "prompt_tokens": 11724,
+      "answer_tokens": 4161
+    },
+    "reduce_with_map_prompt": {
+      "words": 390,
+      "rouge": {
+        "rouge1": {
+          "p": 18.82,
+          "r": 16.2,
+          "f": 17.41
+        },
+        "rouge2": {
+          "p": 2.43,
+          "r": 2.09,
+          "f": 2.24
+        },
+        "rougeL": {
+          "p": 11.02,
+          "r": 9.49,
+          "f": 10.2
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 26.08,
+          "r": 22.45,
+          "f": 24.13
+        },
+        "rouge2": {
+          "p": 3.23,
+          "r": 2.78,
+          "f": 2.99
+        },
+        "rougeL": {
+          "p": 12.37,
+          "r": 10.65,
+          "f": 11.44
+        }
+      },
+      "facts": {
+        "beginning": 2,
+        "middle": 2,
+        "end": 2
+      },
+      "cut_off": false,
+      "llm_calls": 5,
+      "seconds": 253.0,
+      "prompt_tokens": 11360,
+      "answer_tokens": 2972
+    },
+    "refine": {
+      "words": 358,
+      "rouge": {
+        "rouge1": {
+          "p": 25.42,
+          "r": 21.06,
+          "f": 23.04
+        },
+        "rouge2": {
+          "p": 3.08,
+          "r": 2.55,
+          "f": 2.79
+        },
+        "rougeL": {
+          "p": 13.97,
+          "r": 11.57,
+          "f": 12.66
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 33.52,
+          "r": 27.78,
+          "f": 30.38
+        },
+        "rouge2": {
+          "p": 3.36,
+          "r": 2.78,
+          "f": 3.05
+        },
+        "rougeL": {
+          "p": 15.08,
+          "r": 12.5,
+          "f": 13.67
+        }
+      },
+      "facts": {
+        "beginning": 4,
+        "middle": 1,
+        "end": 1
+      },
+      "cut_off": false,
+      "llm_calls": 27,
+      "seconds": 2516.3,
+      "prompt_tokens": 117314,
+      "answer_tokens": 27154,
+      "chunks": 27
+    },
+    "chunk_1000": {
+      "words": 700,
+      "rouge": {
+        "rouge1": {
+          "p": 17.14,
+          "r": 27.78,
+          "f": 21.2
+        },
+        "rouge2": {
+          "p": 1.72,
+          "r": 2.78,
+          "f": 2.12
+        },
+        "rougeL": {
+          "p": 7.43,
+          "r": 12.04,
+          "f": 9.19
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 23.43,
+          "r": 37.96,
+          "f": 28.98
+        },
+        "rouge2": {
+          "p": 2.86,
+          "r": 4.64,
+          "f": 3.54
+        },
+        "rougeL": {
+          "p": 8.29,
+          "r": 13.43,
+          "f": 10.25
+        }
+      },
+      "facts": {
+        "beginning": 5,
+        "middle": 1,
+        "end": 1
+      },
+      "cut_off": false,
+      "llm_calls": 113,
+      "seconds": 2704.8,
+      "prompt_tokens": 130486,
+      "answer_tokens": 31841,
+      "chunks": 102
+    },
+    "chunk_2000": {
+      "words": 1119,
+      "rouge": {
+        "rouge1": {
+          "p": 15.37,
+          "r": 39.81,
+          "f": 22.18
+        },
+        "rouge2": {
+          "p": 2.33,
+          "r": 6.03,
+          "f": 3.36
+        },
+        "rougeL": {
+          "p": 6.79,
+          "r": 17.59,
+          "f": 9.8
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 19.12,
+          "r": 49.54,
+          "f": 27.6
+        },
+        "rouge2": {
+          "p": 3.13,
+          "r": 8.12,
+          "f": 4.52
+        },
+        "rougeL": {
+          "p": 7.24,
+          "r": 18.75,
+          "f": 10.44
+        }
+      },
+      "facts": {
+        "beginning": 5,
+        "middle": 5,
+        "end": 1
+      },
+      "cut_off": false,
+      "llm_calls": 58,
+      "seconds": 1837.6,
+      "prompt_tokens": 112576,
+      "answer_tokens": 20703,
+      "chunks": 51
+    },
+    "chunk_6000": {
+      "words": 558,
+      "rouge": {
+        "rouge1": {
+          "p": 25.45,
+          "r": 32.87,
+          "f": 28.69
+        },
+        "rouge2": {
+          "p": 3.41,
+          "r": 4.41,
+          "f": 3.85
+        },
+        "rougeL": {
+          "p": 11.29,
+          "r": 14.58,
+          "f": 12.73
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 32.62,
+          "r": 42.13,
+          "f": 36.77
+        },
+        "rouge2": {
+          "p": 4.85,
+          "r": 6.26,
+          "f": 5.47
+        },
+        "rougeL": {
+          "p": 12.19,
+          "r": 15.74,
+          "f": 13.74
+        }
+      },
+      "facts": {
+        "beginning": 3,
+        "middle": 2,
+        "end": 5
+      },
+      "cut_off": false,
+      "llm_calls": 24,
+      "seconds": 979.3,
+      "prompt_tokens": 98687,
+      "answer_tokens": 9278,
+      "chunks": 20
+    },
+    "fixed_tokens": {
+      "words": 695,
+      "rouge": {
+        "rouge1": {
+          "p": 21.44,
+          "r": 34.49,
+          "f": 26.44
+        },
+        "rouge2": {
+          "p": 2.88,
+          "r": 4.64,
+          "f": 3.56
+        },
+        "rougeL": {
+          "p": 9.21,
+          "r": 14.81,
+          "f": 11.36
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 26.91,
+          "r": 43.29,
+          "f": 33.19
+        },
+        "rouge2": {
+          "p": 4.32,
+          "r": 6.96,
+          "f": 5.33
+        },
+        "rougeL": {
+          "p": 10.36,
+          "r": 16.67,
+          "f": 12.78
+        }
+      },
+      "facts": {
+        "beginning": 3,
+        "middle": 5,
+        "end": 2
+      },
+      "cut_off": false,
+      "llm_calls": 26,
+      "seconds": 1008.9,
+      "prompt_tokens": 99530,
+      "answer_tokens": 10144,
+      "chunks": 22
+    },
+    "fixed_tokens_overlap15": {
+      "words": 881,
+      "rouge": {
+        "rouge1": {
+          "p": 18.84,
+          "r": 38.43,
+          "f": 25.29
+        },
+        "rouge2": {
+          "p": 3.18,
+          "r": 6.5,
+          "f": 4.27
+        },
+        "rougeL": {
+          "p": 8.63,
+          "r": 17.59,
+          "f": 11.58
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 25.09,
+          "r": 51.16,
+          "f": 33.66
+        },
+        "rouge2": {
+          "p": 4.09,
+          "r": 8.35,
+          "f": 5.49
+        },
+        "rougeL": {
+          "p": 10.22,
+          "r": 20.83,
+          "f": 13.71
+        }
+      },
+      "facts": {
+        "beginning": 4,
+        "middle": 5,
+        "end": 3
+      },
+      "cut_off": false,
+      "llm_calls": 31,
+      "seconds": 1186.3,
+      "prompt_tokens": 116489,
+      "answer_tokens": 11945,
+      "chunks": 26
+    },
+    "model_1b": {
+      "words": 1342,
+      "rouge": {
+        "rouge1": {
+          "p": 5.81,
+          "r": 18.06,
+          "f": 8.79
+        },
+        "rouge2": {
+          "p": 0.6,
+          "r": 1.86,
+          "f": 0.9
+        },
+        "rougeL": {
+          "p": 3.28,
+          "r": 10.19,
+          "f": 4.96
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 7.38,
+          "r": 22.92,
+          "f": 11.16
+        },
+        "rouge2": {
+          "p": 0.82,
+          "r": 2.55,
+          "f": 1.24
+        },
+        "rougeL": {
+          "p": 3.95,
+          "r": 12.27,
+          "f": 5.98
+        }
+      },
+      "facts": {
+        "beginning": 1,
+        "middle": 0,
+        "end": 0
+      },
+      "cut_off": true,
+      "llm_calls": 31,
+      "seconds": 223.0,
+      "prompt_tokens": 101622,
+      "answer_tokens": 12818,
+      "chunks": 27
+    },
+    "long_context": {
+      "words": 352,
+      "rouge": {
+        "rouge1": {
+          "p": 27.73,
+          "r": 21.76,
+          "f": 24.38
+        },
+        "rouge2": {
+          "p": 4.14,
+          "r": 3.25,
+          "f": 3.64
+        },
+        "rougeL": {
+          "p": 14.16,
+          "r": 11.11,
+          "f": 12.45
+        }
+      },
+      "rouge_stem": {
+        "rouge1": {
+          "p": 34.51,
+          "r": 27.08,
+          "f": 30.35
+        },
+        "rouge2": {
+          "p": 5.33,
+          "r": 4.18,
+          "f": 4.68
+        },
+        "rougeL": {
+          "p": 15.93,
+          "r": 12.5,
+          "f": 14.01
+        }
+      },
+      "facts": {
+        "beginning": 1,
+        "middle": 1,
+        "end": 1
+      },
+      "cut_off": false,
+      "llm_calls": 1,
+      "seconds": 423.3,
+      "prompt_tokens": 88038,
+      "answer_tokens": 808,
+      "tokens_read": 88038
+    }
+  },
+  "environment": {
+    "ollama_version": "0.40.22",
+    "model": "gemma3:4b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "parameters": "3.9B",
+    "model_max_context": 131072,
+    "num_ctx": 8192,
+    "temperature": 0.0,
+    "seed": 42,
+    "loaded": [
+      {
+        "name": "gemma3:4b-it-q4_K_M",
+        "size_gb": 3.49,
+        "gpu_gb": 1.54
+      }
+    ],
+    "python": "3.13.17",
+    "machine": "Windows-11-10.0.26300-SP0"
+  },
+  "document": {
+    "tokens": 87946,
+    "words": 40371,
+    "reference_tokens": 883,
+    "reference_words": 432
+  },
+  "fact_detail": {
+    "beginning": {
+      "narrator gets a job through Hamdi": true,
+      "Raif is a German translator": true,
+      "Raif falls ill": true,
+      "narrator reads Raif's notebook": true,
+      "Raif is sent to Germany (soap trade)": true
+    },
+    "middle": {
+      "Raif admires a painting in an exhibition": true,
+      "the painting resembles a Madonna": true,
+      "Raif meets Maria Puder": true,
+      "Maria performs at the Atlantik": true,
+      "friendship becomes love": true
+    },
+    "end": {
+      "Maria falls ill": true,
+      "Raif's father dies, he returns": false,
+      "Maria's letters stop": false,
+      "Raif learns that Maria died": true,
+      "Raif and Maria have a daughter": true
+    }
+  },
+  "fact_detail_map": {
+    "beginning": {
+      "narrator gets a job through Hamdi": true,
+      "Raif is a German translator": true,
+      "Raif falls ill": true,
+      "narrator reads Raif's notebook": true,
+      "Raif is sent to Germany (soap trade)": true
+    },
+    "middle": {
+      "Raif admires a painting in an exhibition": true,
+      "the painting resembles a Madonna": true,
+      "Raif meets Maria Puder": true,
+      "Maria performs at the Atlantik": true,
+      "friendship becomes love": true
+    },
+    "end": {
+      "Maria falls ill": true,
+      "Raif's father dies, he returns": false,
+      "Maria's letters stop": false,
+      "Raif learns that Maria died": true,
+      "Raif and Maria have a daughter": true
+    }
+  },
+  "faithfulness": [
+    {
+      "sentence": "Ankara’da işsizlik ve yoksulluk içinde yaşayan anlatıcı, hayatının dönüm noktası olacak bir dizi karşılaşma yaşamaya başlar.",
+      "similarity": 0.3,
+      "evidence": "Ben de yaşayacağım... Ama nasıl yaşayacağım!.. Bundan sonraki hayatım nasıl dayanılmaz bir işkence olacak!.. Ama ben dayanacağım...",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Eski dostu Hamdi’yi ziyaret eder, başarılı bir müdür muavini olmuş ve ona destek olmaya çalışan bir iş adamı olarak hayatını yeni bir yöne çevirir.",
+      "similarity": 0.17,
+      "evidence": "Ona ne kadar muhtaç olduğumu şimdi anlıyordum. Ben hayatta yalnız başına yürüyebilecek bir insan değildim. Daima onun gibi bir desteğe muhtaçtım. Bunl",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Hamdi’nin şirketi, bankalar ve devlet daireleri arasında iletişim kuran Raif Efendi adında bir tercümanla çalışmaya başlarken, anlatıcı Raif Efendi’nin sıkıcı düzeninden kaçarak onunla arkadaşlık kurar.",
+      "similarity": 0.28,
+      "evidence": "Bununla beraber, artık ben de Raif Efendi’den sıkılmaya başlamıştım. Şirkette pek fazla oturduğum yoktu. Elimde bir evrak çantasıyla bankaları ve sipa",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Raif Efendi’nin, Hamdi’nin sert eleştirilerine rağmen sakin ve profesyonel kalması, anlatıcıyı şaşırtır ve onun hayatındaki karmaşıklığı anlamaya çalışır.",
+      "similarity": 0.21,
+      "evidence": "Arkadaşların anlattığına göre, o oldum olası böyle yaşamaktaydı. Kendisinin herhangi bir şekilde heyecanlandığını şimdiye kadar gören yoktu. Amirlerin",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Raif Efendi’nin çizimleri, Hamdi’nin zayıf ve çaresiz kişiliğini ortaya çıkarır ve Raif Efendi’nin empati kurmasına yol açar.",
+      "similarity": 0.16,
+      "evidence": "“Evet!” Bu anda merakım büsbütün arttı. Raif Efendi’nin defterini ellerimle yok etmek, benim için imkânsızdı: “Ne münasebet, Raif Bey!” dedim.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Zamanla, Raif Efendi’nin hastalığı ve ailesinin (Mihriye Hanım ve kızı Neclâ) endişesi artar.",
+      "similarity": 0.21,
+      "evidence": "Mihriye Hanım tekrar gelerek: “Kapı çalınca uyanmış. Buyurun!” dedi. Raif Efendi’nin halini bu sefer biraz düşkün buldum.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Annesinin ölümünden sonra defterini okumasını isteyen Raif Efendi, hayatının en önemli kısımlarını ihtiva eden defterle artık alakasını keser.",
+      "similarity": 0.3,
+      "evidence": "Hayatının en mühim kısımlarını ihtiva ettiği muhakkak olan bu defterle bile artık alakasını kesmiş bulunduğunu anladım. Ayrılmak için elini öptüm. Doğ",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Bu olay, anlatıcıyı sokağa koşarak defterini okumaya ve hayatın anlamı, insan ilişkileri ve siyaset üzerine düşünmeye teşvik eder.",
+      "similarity": 0.16,
+      "evidence": "Şirkette Raif Efendi’nin boş masasına oturdum ve siyah kaplı defterini önüme koyarak bir kere daha okumaya başladım.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Almanya’ya yerleşmiş genç bir Türk adam, hayatını sorgulayan ve sabunculuk mesleğini öğrenme hedefiyle Berlin’e gelmiş, ancak şehrin monotonluğu ve iş bulma çabalarının sonuçsuz kalması onu hayrete düşürüyor.",
+      "similarity": 0.19,
+      "evidence": "Babama büsbütün yalan söylemiş olmamak için, birkaç Türk arkadaşın yardımıyla, bir lüks sabun firmasına müracaat ettim. Bir İsveç grubuna ait olan müe",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Alman toplumunu gözlemleyerek, Turgenyev’in “Klara Miliç” adlı eserini okuyarak karakterin iç dünyasına yoğun bir şekilde dalıyor ve onunla tuhaf bir bağ kuruyor.",
+      "similarity": 0.19,
+      "evidence": "Üzerimde en çok tesir yapanlar Rus muharrirleriydi. Turgenyev’in koskocaman hikâyelerini bir defada sonuna kadar okuduğum oluyordu. Hele bunlardan bir",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Sergiye gittiğinde “Kürk Mantolu Madonna” adlı portreye hayran kalıyor ve ressamın kim olduğunu öğrenmeye çalışıyor.",
+      "similarity": 0.31,
+      "evidence": "“Maria” dedim. “Maria! Benim Kürk Mantolu Madonnam! Birdenbire ne oldu?",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Portrenin hayatın zorluklarına rağmen umutlu ve düşünceli bir kadın portresi olduğunu düşünerek hayatın anlamını sorguluyor.",
+      "similarity": 0.24,
+      "evidence": "O andaki hislerimi, bilhassa aradan bu kadar seneler geçtikten sonra, anlatmama imkân yok. Yalnız orada, kürk mantolu bir kadın portresinin önünde, mı",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Adam, İstanbul’da tanıştığı “Kürk Mantolu Madonna” adlı kadından derinden etkileniyor.",
+      "similarity": 0.41,
+      "evidence": "“Maria” dedim. “Maria! Benim Kürk Mantolu Madonnam! Birdenbire ne oldu?",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "İlk karşılaştığında kaçma eğiliminde olsa da, sergide gördüğü resimle bu alışkanlığı bırakıp kadına hayran kalmaya başlıyor.",
+      "similarity": 0.2,
+      "evidence": "“Berlin’de... Bir resim sergisinde tesadüf etmiştim... Galiba ressamdı...” Kadın birdenbire alakalandı:",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Günlerini onun önünde geçiyor, onu seyretmek için uzun saatler bekliyor ve hatta onunla bir aşk sahnesi tasavvur ediyor.",
+      "similarity": 0.25,
+      "evidence": "Onunla bir aşk sahnesi tasavvur etmek değil, karşı karşıya, iki dost gibi oturmayı düşünmek bile elimden gelmiyordu. Buna mukabil, gidip o tabloyu sey",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Sergi bekçileri ve ressamlar, adamın bu tuhaf davranışını fark ediyor ve onunla ilgileniyor.",
+      "similarity": 0.22,
+      "evidence": "“Berlin’de... Bir resim sergisinde tesadüf etmiştim... Galiba ressamdı...” Kadın birdenbire alakalandı:",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Bir gün, kadın kendisiyle tanışır ve adam, kadının ilgisizliğinden dolayı rahatsız olurken, kadının ilgisiyle etkilenir.",
+      "similarity": 0.26,
+      "evidence": "Fakat şimdi gönlüm rahattı. Birkaç dakika evvelki edepsizce şüphelerimden dolayı büyük bir utanma ve karşımdaki kadına karşı da, beni bu şüphelerden k",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Kadın, adamın bu ilgisizliğine rağmen yanına oturur ve onunla sohbet eder.",
+      "similarity": 0.17,
+      "evidence": "İçimde onu kaybetmiş gibi değil, asıl şimdi bulmuş gibi bir his vardı. Dün akşam bana: “Seninle şöyle bir oturup konuşamadık!” demişti. Ben artık böyl",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Bu sohbet sırasında, adam kadının bacaklarını inceler ve onunla bir tür fiziksel etkileşim yaşar.",
+      "similarity": 0.12,
+      "evidence": "“Nurten’i yollayıver. Üç adımlık yer!” “Gece vakti bacak kadar çocuğu bakkala nasıl yollarım? Bu soğukta, sonra kız...",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Bu karşılaşma, adamın hayatının anlamını sorgulamasına ve Avrupa’ya gitme kararı almasına neden olur.",
+      "similarity": 0.3,
+      "evidence": "“Fabrikaya!” “Bugün gitmesen olmaz mı?” “Olur, fakat neden?” “Bilmem...",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Berlin’de tuhaf ve rahatsız edici bir deneyim yaşayan adam, sabah kürk mantoluydu ve keskin bakışlı bir kadın tarafından bir şeyler anlatılmaya çalışıldığını gördüğü rahatsız edici rüyalar görüyor.",
+      "similarity": 0.33,
+      "evidence": "Sabaha karşı sıkıntılı rüyalar gördüm, kürk mantolu kadın türlü şekillerde karşıma çıkıyor, o müthiş ve ezici tebessümüyle beni kıvrandırıyordu. Ona b",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Fabrika kapısında işsizliğin getirdiği endişeleri yenmek için çalışırken, Havran’da büyük bir sabunhane kurma planıyla hayalleri birleşiyor.",
+      "similarity": 0.23,
+      "evidence": "Dört elle işe sarılmaya ve işsizliğin doğurduğu sıkıntılı vehimlerden bu şekilde kurtulmaya azmetmiştim. İçerisine gül esansı atılan sabun kazanlarını",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Ancak, iç dünyasında yaşadığı karmaşık duygular ve hayalleriyle gerçeklik arasındaki ayrım onu rahatsız ediyor.",
+      "similarity": 0.24,
+      "evidence": "İstemiyorum. Kendimi herkesin akıllısı veya duygulusu yerine koymak istemiyorum. İç ve gül!..” Biraz sarhoş olmaya başladığını anlamıştım.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Kabarede kürk mantolu kadını tekrar görüyor ve bu kadının aslında bir sanatçı olduğunu anlıyor.",
+      "similarity": 0.22,
+      "evidence": "“Maria” dedim. “Maria! Benim Kürk Mantolu Madonnam! Birdenbire ne oldu?",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Sanat galerisinde tanışan iki yabancı, O ve kadın, tuhaf bir çekim ve merak beslenmesiyle ilginç bir etkileşim kuruyor.",
+      "similarity": 0.17,
+      "evidence": "Bunları bir yabancıyı besler gibi doyuracağım, oradan oraya sürükleyeceğim ve daima merhamet ve istihfafla seyredeceğim. Gene dün akşam anladım ki, ha",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "O, kadının davranışlarından ve söylediklerinden şaşkınlık içinde kalıyor.",
+      "similarity": 0.24,
+      "evidence": "Nasıl söyleyeyim... Estetik değil... Sonra ben tabiatı çok severim... Tabii olmayan şeylere karşı her zaman çekingen davranırım...",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Kadın, O’na arkadaşlık teklif ediyor ve bu teklif O’nun için ne anlama geldiği belirsiz.",
+      "similarity": 0.29,
+      "evidence": "Bir kadın, bir erkeğe bu şekilde ne teklif edebilirdi? Hiçbir şey bilmiyordum. Hiç tecrübem yoktu ve insanları hiç tanımıyordum. O bunu fark etmişti.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "İkisi arasında tuhaf bir bağ oluşmaya başlar.",
+      "similarity": 0.24,
+      "evidence": "Fakat birkaç dakika sonra: “Hayır, ufak değiller!” dedi. “İkisi de işe gidiyorlar. Onlar da bizim gibi memur.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Kadının, O’nunla arkadaş olmak istese de, davranışları ve söyledikleriyle O’nun kafasını karıştırıyor.",
+      "similarity": 0.2,
+      "evidence": "Nasıl söyleyeyim... Estetik değil... Sonra ben tabiatı çok severim... Tabii olmayan şeylere karşı her zaman çekingen davranırım...",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "İkisi, birbirlerinin geçmişlerini ve düşüncelerini anlamaya çalışırken, garip ve absürt bir sohbet yürütüyorlar.",
+      "similarity": 0.18,
+      "evidence": "Fakat birkaç dakika sonra: “Hayır, ufak değiller!” dedi. “İkisi de işe gidiyorlar. Onlar da bizim gibi memur.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Sonunda, kadın O’na evine kadar eşlik ediyor ve O, kadının kendisine karşı hissettiği ilgiyi anlamakta zorlanıyor.",
+      "similarity": 0.18,
+      "evidence": "Halk her yabancıya adeta zorla evine girmiş biri gibi bakar... Halbuki Türkiye’de herkes, bir ecnebiye bir kolaylık yapmak için sanki fırsat bekliyor;",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria adında bir kadına duyulan hayranlığın ve onu bekleyişin anlatılmasını içeren bu hikayede, Maria Puder adlı bir kadına duyulan hayranlığın ve onu bekleyişin anlatılıyor.",
+      "similarity": 0.19,
+      "evidence": "Ondan ayrılmanın bana güç geleceğini biliyordum. Fakat bunun bu kadar korkunç, bu kadar acı olacağını tasavvur edememiştim. Raif Efendi, tekrar dudakl",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria’nın varlığının hayatındaki boşluğu doldurduğunu ve ona karşı duyduğu derin hissin, daha önce hiç yaşamamış olduğu bir ihtiyaç olduğunu ifade ediyor.",
+      "similarity": 0.2,
+      "evidence": "Bir hayatı baştan aşağı dolduracak kadar zengin olan hatıralar, böyle kısa bir zamana sıkıştırıldıkları için hakikattekinden daha canlı, daha tesirliy",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Bu roman, Maria Puder adlı gizemli ve karmaşık bir kadınla tanışan genç bir adamın hikayesini anlatıyor.",
+      "similarity": 0.18,
+      "evidence": "“İsmini hatırlıyor musunuz?” “Galiba Puder olacaktı... Öyle ya, Maria Puder! Tablonun altında imzası vardı...",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "İlk karşılaşmalarında, adam Maria’nın durgun ve huzursuz tavırlarından rahatsız olurken, Maria’nın travmatik geçmişi, insanlara olan güvensizliği ve erkeklerle olan karmaşık ilişkileriyle dikkat çeker.",
+      "similarity": 0.16,
+      "evidence": "Ellerini yakaladım. En kıymetli hazinesini, hayatının sebebini kaybetmek üzere olan bir insan gibi, sesim heyecandan titreyerek: “Maria” dedim. “Maria",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "İkili, Romanisches Kaffe’de sohbet ederken aşkın tarif edilemez bir his olduğunu savunur, adam ise aşkın içimizde biriken ve şiddetlenerek ortaya çıktığını açıklar.",
+      "similarity": 0.23,
+      "evidence": "“Romanisches Kaffe’ye mi?” “Evet, biliyor musunuz? Gittiniz mi?” “Hayır, duydum!”",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Adam, Maria’nın sokakçı tavırlarından rahatsız olup onu serbest bırakır ve ikili arasında bir bağ oluşmaya başlar.",
+      "similarity": 0.18,
+      "evidence": "Hizmetçinin yatağın kenarına bıraktığı sabah gazetelerini karıştırmaya başladım. Maria’nın halinde tuhaf bir telaş, adeta bir rahatsızlık vardı. Gazet",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria, annesiyle Prag’a gider ve yılbaşı gecesi adamla sarhoş olup eğlenmeyi teklif ederken, dans etmekten fazla zevk almadığını ve bazen dans eden kimsenin sıkıntıya katlandığını belirtir.",
+      "similarity": 0.4,
+      "evidence": "Ne dersin? Hem biz seninle hiç dans etmedik değil mi?” “Hayır, etmedik!” “Ben zaten dans etmekten fazla zevk almam, bazen dans ettiğim kimse hoşuma gi",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Adam ve Maria arasındaki ilişki, dostlukta fedakarlık yapmanın gerekliliğini vurgulayarak, arkadaşlıkta bir çıkmaza girer.",
+      "similarity": 0.22,
+      "evidence": "“Bu iş için hoşuna gideceğimi tahmin etmem!” “Ben de tahmin etmem... Ama olsun, arkadaşlıkta fedakârlık lazımdır!” ## Kısım 7",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Adam, Maria’ya karşı yoğun bir tutku ve sahiplenme hissi taşırken, Maria da benzer karmaşık duygularla mücadele eder.",
+      "similarity": 0.15,
+      "evidence": "Burayı dolduran bir sürü insandan biriyiz. Zaten onların da bakalım hepsi göründükleri gibi mi? İstemiyorum. Kendimi herkesin akıllısı veya duygulusu ",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Yılbaşı gecesi, adamın Maria’yı kurtarmak için Berlin’e gitmesiyle hikaye daha da karmaşıklaşır.",
+      "similarity": 0.17,
+      "evidence": "Ama biz felsefeyi bırakalım da, canın isterse, yılbaşı gecesi beraber bir yere gidelim. Benim Atlantik’teki işim gece yarısından evvel biter, çünkü o ",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria, hastanede 25 gün sonra çıkışını ister ve annesinin yardımını kabul etmez.",
+      "similarity": 0.26,
+      "evidence": "Demek ki, ben böyleyim... Bunu olduğu gibi kabul etmekten başka çare yok... Ne kadar isterdim... Başka türlü olmayı ne kadar isterdim...",
+      "unknown": [
+        "25"
+      ],
+      "origin": "map"
+    },
+    {
+      "sentence": "Yılbaşı gecesi, Maria’nın anılarını hatırlama ihtiyacı doğar ve yalnızlığının ve ölümünden korktuğunu dile getirir.",
+      "similarity": 0.17,
+      "evidence": "“On sene mi? İmkânı yok...” Kadın beni tekrar süzdükten sonra, biraz kenara çekti: “Görüyorum ki, Maria Puder’in ölümü sizi alakadar ediyor.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Adam, Maria’nın Berlin’e gitmesini hayatın geçici ve anlamsız olduğunu kanıtlayan bir olay olarak yorumlar.",
+      "similarity": 0.16,
+      "evidence": "Orada bu Maria Puder’le annesine tesadüf ettik. Annesiyle aram pek iyi değildi, fakat orada bunun üzerinde durmadık. Maria pek zayıf ve halsizdi, Berl",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Sonunda, yazar Maria’nın yanından ayrılıp onu beklemeye karar verir, bu bekleyiş hayatın anlamını sorgulamasına ve Maria’nın kaybının hayatını sonsuza kadar değiştireceğini ima eder.",
+      "similarity": 0.17,
+      "evidence": "Evet... Onu görmek ve bütün bunları anlatmak lazımdı. Sabahleyin o kadar kolay kabul ettiğim korkunç kararı değiştirmeliydi... Değiştirecekti.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Elias, Havran’a yerleşir ve babasının mirası olan zeytinlikleri ve iki sabunhaneyi enişkelerinden birine sattırır.",
+      "similarity": 0.24,
+      "evidence": "Fakat artık değişecektim. Meslek kitapları dışındaki okumayı da azaltacaktım. Benim gibi bir eşraf çocuğunun mesut olmaması için ne sebep vardı? Babam",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Annesi gömü işlemlerini hallederken, ablalari büyük paralar harcayarak gömü aramaya devam eder.",
+      "similarity": 0.23,
+      "evidence": "Onların tavsiyeleriyle zeytinliklerde kazılmadık ağaç dibi, evde eşilmedik duvar kenarı kalmadı. Elinde avcunda kalan beş on parça altını bu uğurda ha",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria Puder ile Almanya’da mektuplaşır, ancak uzun süre haber alamayınca umudunu kaybeder.",
+      "similarity": 0.32,
+      "evidence": "Bir daha Maria Puder’den haber alamadım ve ismini duyamadım... Yalnız dün... Fakat daha buraya gelmedik... Bir ay sonra, son göndermiş olduğum mektupl",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "İstanbul’dan zeytinliklere sipariş verir, ancak çevresi tarafından kötüye kullanılır ve Maria’dan haber alamadığı on yıllık süreçte hayata karşı umudunu yitirir.",
+      "similarity": 0.18,
+      "evidence": "Buna rağmen yaşadım... Ama, işte netice meydanda... Eğer buna yaşamak demek caizse, yaşadım... Bir daha Maria’dan haber alamadım.",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Bu arada, Raif adında yaşlı bir Alman adam, hayatında hiçbir şeyin kendisini tatmin etmediğini ve insanlara güvenmekte zorlandığını ifade eder.",
+      "similarity": 0.15,
+      "evidence": "Hiçbir şey değildim... Senelerden beri aynı evde beraber yaşadık... Bu adam kimdir diye merak etmediler... Şimdi çekilip gideceğimden korkuyorlar...”",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Eniştesi tarafından borçlarından kurtarıldıktan sonra zeytinliklerini kaybeder ve Berlin’de çalışır.",
+      "similarity": 0.27,
+      "evidence": "Eniştelerim tarafından aptal yerine kon dum ve aldırış etmedim. Borçlarım, borçlarımın faizi ve ev lenme masrafları elimde avcumda kalan birkaç parça ",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Ankara’ya taşınarak kendisine güvenilen birinin vaatlerine karşılık hayal kırıklığına uğrar.",
+      "similarity": 0.17,
+      "evidence": "“Orada kimse yok!” dedi. Yüreğim hopladı: “Başka yere mi taşındılar!” Telaş ve heyecanım karşımdakini biraz yumuşatmışa benziyordu, başını sallayarak ",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Özellikle Maria adında bir kadının kendisine olan bağlılığı onu tedirgin eder.",
+      "similarity": 0.18,
+      "evidence": "“İlerde arkadaşlığımızı bulandırması ihtimali olan şeyleri açıkça konuşmaktan çekinmemeliyiz. Bu gibi meselelerde korkaklık zararlıdır... Ne olur? Anl",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Prag’da Frau Döppke ile tanışan Raif, hayatındaki hayal kırıklıklarını ve hatalarını hatırlatır.",
+      "similarity": 0.19,
+      "evidence": "Sesi de hiç değişmemişti: “Ah, Frau van Tiedemann, sizi Ankara’da görmek kimin aklına gelirdi?” dedim. “Hayır, Frau van Tiedemann değil... Sadece Frau",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Otel garsonu olan bir anlatıcı, Maria Puder’i az tanıyarak resim yeteneğinden etkilenir ve onun ölümünden derinden etkilenir.",
+      "similarity": 0.34,
+      "evidence": "Onun için, sözüne devam etmesini büyük bir alakayla bekleyerek gözlerinin içine baktım. Kadın, eşyasını vagona yerleştirmiş olan otel garsonunu savdık",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria, Prag’da bir Türk’le yaşadığı ve bir çocuk sahibi olduğu ortaya çıkar.",
+      "similarity": 0.23,
+      "evidence": "Nerede?” “Türkiye’de!” “Türk müsünüz?” “Evet!”",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Anlatıcı, Maria’nın ölümünün kendisini bir hayatı kaybetme durumuna düşürdüğünü düşünür ve Maria’ya duyduğu aşkın ölümden sonra bile devam ettiğini fark eder.",
+      "similarity": 0.19,
+      "evidence": "Ellerini yakaladım. En kıymetli hazinesini, hayatının sebebini kaybetmek üzere olan bir insan gibi, sesim heyecandan titreyerek: “Maria” dedim. “Maria",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Son olarak, Raif Efendi’nin defteri son sayfalarına gelmiş, ölümünden sonra iç dünyasında garip bir teselli hissiyle karşılaşır.",
+      "similarity": 0.2,
+      "evidence": "Bir an kararsızca durup bekledim. Raif Efendi’yi son bir defa görmeden gitmek istemiyordum. Fakat buna tahammül edemeyeceğimi, bütün bir gece, hayatın",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Raif Efendi’nin son isteğini yerine getirmek için pişmanlık duymuş ve onunla birlikte yaşadığı anıları gözden geçirerek hayatına başka hiçbir zaman nasip olmayacak kadar değerli bir insanı kaybetmenin acısını algılar.",
+      "similarity": 0.26,
+      "evidence": "Ben artık böyle düşünmüyordum. Dün akşam onunla uzun uzun konuşmuştum. O bu dünyadan ayrılırken, benim hayatıma, başka hiçbir insana nasip olmayacak k",
+      "unknown": [],
+      "origin": ""
+    },
+    {
+      "sentence": "Maria’nın ölümünden sonraki çocukla ilgili belirsizlikler hikayenin sonunu oluşturur.",
+      "similarity": 0.25,
+      "evidence": "“On sene mi? İmkânı yok...” Kadın beni tekrar süzdükten sonra, biraz kenara çekti: “Görüyorum ki, Maria Puder’in ölümü sizi alakadar ediyor.",
+      "unknown": [],
+      "origin": ""
+    }
+  ],
+  "unknown_in_map": {
+    "13": [
+      "Karakterler",
+      "Anlatıcı",
+      "İlginç",
+      "Örgüsü",
+      "Önemli"
+    ],
+    "14": [
+      "Önemli",
+      "Olaylar",
+      "Karakter",
+      "Kişiler",
+      "Karakteri",
+      "Diyalog",
+      "Karakterin"
+    ],
+    "17": [
+      "Önemli",
+      "Olaylar",
+      "İkiliyi",
+      "Kişiler",
+      "Romandaki",
+      "Jigolalar"
+    ],
+    "20": [
+      "Madonnacın"
+    ],
+    "21": [
+      "Hastanesi"
+    ],
+    "22": [
+      "25"
+    ],
+    "24": [
+      "Elias"
+    ]
+  },
+  "unknown_in_final": [
+    "25"
+  ],
+  "paragraph_recall": [
+    54.05,
+    56.62,
+    55.38,
+    51.02,
+    48.61,
+    75.0
+  ],
+  "paragraph_recall_baseline": [
+    33.78,
+    19.12,
+    21.54,
+    26.53,
+    19.44,
+    41.67
+  ],
+  "overflow_error": "Ollama 400: {\"error\":\"the prompt is longer than the context length currently available to the model; shorten the prompt, adjust the context length in settings, or use a model with a longer context length\"}",
+  "speed": [
+    {
+      "prompt_tokens": 518,
+      "prompt_seconds": 6.68,
+      "answer_tokens": 50,
+      "answer_seconds": 2.3
+    },
+    {
+      "prompt_tokens": 1017,
+      "prompt_seconds": 1.21,
+      "answer_tokens": 50,
+      "answer_seconds": 2.42
+    },
+    {
+      "prompt_tokens": 2018,
+      "prompt_seconds": 2.22,
+      "answer_tokens": 50,
+      "answer_seconds": 2.56
+    },
+    {
+      "prompt_tokens": 4018,
+      "prompt_seconds": 4.18,
+      "answer_tokens": 50,
+      "answer_seconds": 2.69
+    },
+    {
+      "prompt_tokens": 7018,
+      "prompt_seconds": 7.16,
+      "answer_tokens": 50,
+      "answer_seconds": 3.72
+    }
+  ],
+  "needle": [
+    {
+      "depth": 0,
+      "cut_off": false,
+      "answered": true,
+      "in_summary": true,
+      "answer": "Profesör Demir eski anketi yeşil bir bavulun içinde saklıyordu."
+    },
+    {
+      "depth": 25,
+      "cut_off": false,
+      "answered": true,
+      "in_summary": true,
+      "answer": "Profesör Demir eski anketi yeşil bir bavulun içinde saklıyordu."
+    },
+    {
+      "depth": 50,
+      "cut_off": false,
+      "answered": true,
+      "in_summary": true,
+      "answer": "Profesör Demir, eski anketi yeşil bir bavulun içinde saklıyordu."
+    },
+    {
+      "depth": 75,
+      "cut_off": false,
+      "answered": true,
+      "in_summary": false,
+      "answer": "Eski anketi Profesör Demir, yeşil bir bavulun içinde saklıyordu."
+    },
+    {
+      "depth": 100,
+      "cut_off": false,
+      "answered": true,
+      "in_summary": false,
+      "answer": "Eski anket, Profesör Demir’in eski anketi yeşil bir bavulun içinde saklıyordu."
+    }
+  ],
+  "environment_small_model": {
+    "ollama_version": "0.40.22",
+    "model": "gemma3:1b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "parameters": "999.89M",
+    "model_max_context": 32768,
+    "num_ctx": 8192,
+    "temperature": 0.0,
+    "seed": 42,
+    "loaded": [
+      {
+        "name": "gemma3:1b-it-q4_K_M",
+        "size_gb": 0.88,
+        "gpu_gb": 0.88
+      },
+      {
+        "name": "gemma3:4b-it-q4_K_M",
+        "size_gb": 3.49,
+        "gpu_gb": 1.54
+      }
+    ]
+  },
+  "reproducible": true,
+  "long_context_num_ctx": 90946,
+  "long_context_memory": [
+    {
+      "name": "gemma3:4b-it-q4_K_M",
+      "size_gb": 3.96,
+      "gpu_gb": 1.44
+    }
+  ]
+}

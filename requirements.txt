@@ -1,0 +1,6 @@
+requests
+sentencepiece
+rouge-score
+scikit-learn
+pdfplumber
+ipykernel

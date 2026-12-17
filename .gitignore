@@ -1,0 +1,9 @@
+# text of the novel: not redistributed
+*.pdf
+!NLP_Project_3_Report.pdf
+data/document.txt
+data/gemma3_tokenizer.model
+results/cache/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
